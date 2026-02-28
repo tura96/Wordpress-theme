@@ -173,7 +173,6 @@ $rgba_color = tisco_hex_to_rgba( $hero_overlay_color, $hero_overlay_opacity / 10
 		</div>
 	</section>
 	
-
 </main><!-- #primary -->
 
 <?php
