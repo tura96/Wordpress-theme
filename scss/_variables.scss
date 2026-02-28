@@ -1,0 +1,273 @@
+/**
+ * TISCO Theme - SCSS Variables
+ * Shared variables for colors, typography, spacing, and other design tokens
+ */
+
+/* ==========================================================================
+   Colors
+   ========================================================================== */
+
+// Primary Colors (Yellow)
+// $color-primary: #FFD700;           // Gold/Yellow
+// $color-primary-dark: #FFC000;      // Darker yellow
+// $color-primary-light: #FFE55C;     // Lighter yellow
+
+// // Accent Yellow
+// $accent-color: #FFEB3B;            // Bright yellow accent
+
+// // Secondary Colors (Black)
+// $color-secondary: #000000;         // Pure black
+// $color-secondary-light: #1a1a1a;   // Very dark gray
+// $color-secondary-lighter: #333;    // Dark gray
+
+// // Neutral Colors
+// $color-text: #1a1a1a;              // Near black text
+// $color-text-light: #666;           // Medium gray text
+// $color-text-lighter: #999;         // Light gray text
+// $color-white: #ffffff;             // Pure white
+// $color-background: #ffffff;        // White background
+// $color-background-light :#e7e5df; 
+// $color-border: #e5e5e5;            // Light gray border
+
+// // Overlay & Special
+// $color-overlay-dark: rgba(0, 0, 0, 0.5);
+// $color-overlay-darker: rgba(0, 0, 0, 0.7);
+// $color-link: #FFD700;              // Yellow links
+// $color-link-hover: #333;        // Darker yellow on hover
+
+$color-primary: #E75252;           // 
+$color-primary: #E85121;           // 
+$color-primary-dark: #e62323;      // Darker yellow
+$color-primary-light: #e27f7f;     // Lighter yellow
+
+// Accent Yellow
+$accent-color: #f8a8a8;            // Bright yellow accent
+
+// Secondary Colors (Black)
+$color-secondary: #000000;         // Pure black
+$color-secondary-light: #1a1a1a;   // Very dark gray
+$color-secondary-lighter: #333;    // Dark gray
+
+// Neutral Colors
+$color-text: #1a1a1a;              // Near black text
+$color-text-light: #666;           // Medium gray text
+$color-text-lighter: #999;         // Light gray text
+$color-white: #ffffff;             // Pure white
+$color-background: #ffffff;        // White background
+$color-background-light :#e7e5df; 
+$color-border: #e5e5e5;            // Light gray border
+
+// Overlay & Special
+$color-overlay-dark: rgba(0, 0, 0, 0.5);
+$color-overlay-darker: rgba(0, 0, 0, 0.7);
+$color-link: #E85121;              // Yellow links
+$color-link-hover: #333;        // Darker yellow on hover
+
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+
+// Font Family
+$font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+$font-family-headings: $font-family-base;
+
+// Font Sizes (base: 16px = 1.6rem)
+$font-size-base: 1.6rem;
+$font-size-small: 1.4rem;
+$font-size-xs: 1.2rem;
+
+// Headings
+$font-size-h1: 3.2rem;
+$font-size-h2: 2.8rem;
+$font-size-h3: 2.4rem;
+$font-size-h4: 2rem;
+$font-size-h5: 1.8rem;
+$font-size-h6: 1.6rem;
+
+// Font Weights
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semi-bold: 600;
+$font-weight-semibold :600;
+$font-weight-bold: 700;
+
+// Line Heights
+$line-height-base: 1.5;
+$line-height-tight: 1.2;
+$line-height-relaxed: 1.8;
+
+// Letter Spacing
+$letter-spacing-normal: 0;
+$letter-spacing-wide: 1px;
+$letter-spacing-wider: 2px;
+
+/* ==========================================================================
+   Spacing
+   ========================================================================== */
+
+// Base Spacing Unit (8px scale)
+$spacing-xs: 0.5rem;    // 8px
+$spacing-sm: 1rem;      // 16px
+$spacing-md: 1.5rem;    // 24px
+$spacing-lg: 2rem;      // 32px
+$spacing-xl: 3rem;      // 48px
+$spacing-2xl: 4rem;     // 64px
+$spacing-3xl: 5rem;     // 80px
+$spacing-4xl: 6rem;     // 96px
+
+// Padding & Margins
+$padding-section-sm: 3rem 2rem;
+$padding-section-md: 4rem 2rem;
+$padding-section-lg: 6rem 2rem;
+$padding-section-xl: 8rem 2rem;
+
+/* ==========================================================================
+   Borders & Shadows
+   ========================================================================== */
+
+// Border Radius
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 12px;
+
+// Border Widths
+$border-width: 1px;
+$border-width-thick: 4px;
+
+// Box Shadows
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.15);
+$shadow-xl: 0 12px 24px rgba(0, 0, 0, 0.2);
+
+/* ==========================================================================
+   Transitions & Animations
+   ========================================================================== */
+
+$transition-fast: 0.2s ease;
+$transition-base: 0.3s ease;
+$transition-slow: 0.5s ease;
+
+/* ==========================================================================
+   Layout
+   ========================================================================== */
+
+// Container Sizes
+$container-max-width: 1200px;
+$container-max-width-lg: 1400px;
+$container-padding: 2rem;
+
+// Z-Index Scale
+$z-index-dropdown: 10;
+$z-index-fixed: 100;
+$z-index-modal: 1000;
+
+/* ==========================================================================
+   Breakpoints
+   ========================================================================== */
+
+$breakpoint-xs: 480px;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+/* ==========================================================================
+   Mixins
+   ========================================================================== */
+
+@mixin flex-center {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+@mixin flex-between {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+@mixin container {
+	max-width: $container-max-width;
+	margin: 0 auto;
+	padding: 0 $container-padding;
+}
+
+@mixin container-lg {
+	max-width: $container-max-width-lg;
+	margin: 0 auto;
+	padding: 0 $container-padding;
+}
+
+@mixin heading {
+	font-weight: $font-weight-bold;
+	line-height: $line-height-tight;
+	margin-bottom: 0.5em;
+}
+
+@mixin responsive-grid($columns-desktop, $columns-tablet: 2, $columns-mobile: 1, $gap: $spacing-lg) {
+	display: grid;
+	grid-template-columns: repeat($columns-desktop, 1fr);
+	gap: $gap;
+
+	@media (max-width: $breakpoint-lg) {
+		grid-template-columns: repeat($columns-tablet, 1fr);
+	}
+
+	@media (max-width: $breakpoint-md) {
+		grid-template-columns: repeat($columns-mobile, 1fr);
+	}
+}
+
+@mixin truncate($lines: 1) {
+	@if $lines == 1 {
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	} @else {
+		display: -webkit-box;
+		-webkit-line-clamp: $lines;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+}
+
+@mixin button-base {
+	display: inline-block;
+	padding: $spacing-sm $spacing-lg;
+	border: none;
+	border-radius: $border-radius-md;
+	font-size: $font-size-base;
+	font-weight: $font-weight-semi-bold;
+	cursor: pointer;
+	transition: all $transition-base;
+	text-decoration: none;
+	text-align: center;
+}
+
+@mixin button-primary {
+	@include button-base;
+	background: $color-primary;
+	color: $color-white;
+
+	&:hover,
+	&:focus {
+		background: $color-primary-dark;
+		text-decoration: none;
+	}
+}
+
+@mixin button-secondary {
+	@include button-base;
+	background: transparent;
+	color: $color-primary;
+	border: 2px solid $color-primary;
+
+	&:hover,
+	&:focus {
+		background: $color-primary;
+		color: $color-white;
+		text-decoration: none;
+	}
+}

@@ -1,0 +1,51 @@
+<Contact Form 7>
+Title: TISCO Contact Form
+Description: Contact form for TISCO website
+
+Form:
+<label> Your name
+    [text* your-name autocomplete:name] </label>
+
+<label> Your email
+    [email* your-email autocomplete:email] </label>
+
+<label> Subject
+    [text* your-subject] </label>
+
+<label> Your message (optional)
+    [textarea your-message] </label>
+
+[submit "Submit"]
+
+Mail:
+From: [your-email]
+Subject: New Contact Form Submission from [your-name]
+Body:
+Name: [your-name]
+Email: [your-email]
+Subject: [your-subject]
+Message:
+[your-message]
+
+Mail (2):
+Active: Off
+Subject: Confirmation
+Body: Thank you for contacting us. We will get back to you soon.
+
+Messages:
+validation_error: "One or more fields have an error. Please check and try again."
+spam: "Failed SPAM check."
+accept_terms: "You must accept the terms and conditions."
+invalid_required: "This field is required."
+invalid_too_long: "This field has too long input."
+invalid_number: "This field should be a number."
+number_too_small: "This number is too small."
+number_too_large: "This number is too large."
+not_a_number: "This is not a number."
+contact_form_invalid_mailbox: "There is a field with invalid mailbox syntax."
+allowed_mail_tags: "Allowed mail-tags: [your-name], [your-email], [your-subject], [your-message]"
+
+Additional Settings:
+on_sent_ok: "alert('Thank you for your message. We will get back to you soon.');"
+on_submit: ""
+</Contact Form 7>

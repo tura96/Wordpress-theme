@@ -1,0 +1,15 @@
+/**
+ * Links
+ */
+
+a {
+	color: $color-link;
+	text-decoration: none;
+	transition: color $transition-fast;
+
+	&:hover,
+	&:focus {
+		color: $color-link-hover;
+		text-decoration: underline;
+	}
+}

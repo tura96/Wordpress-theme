@@ -1,0 +1,528 @@
+/* ==========================================================================
+   Page Templates Styles
+   ========================================================================== */
+
+/* Hero Sections */
+.hero-section,
+.about-hero,
+.portfolio-hero {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: #fff;
+	min-height: 400px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+	overflow: hidden;
+	margin-bottom: 4rem;
+}
+
+.hero-section::before,
+.about-hero::before,
+.portfolio-hero::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.3);
+	z-index: 1;
+}
+
+.hero-content,
+.hero-overlay {
+	position: relative;
+	z-index: 2;
+	text-align: center;
+}
+
+.hero-title {
+	font-size: 4rem;
+	margin-bottom: 1rem;
+	font-weight: 700;
+}
+
+.hero-subtitle {
+	font-size: 1.8rem;
+	margin-bottom: 0;
+	opacity: 0.95;
+}
+
+.hero-image {
+	max-width: 100%;
+	height: auto;
+	margin-top: 2rem;
+}
+
+/* Container */
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 2rem;
+}
+
+/* Services Grid */
+.services-grid,
+.services-preview .services-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 2rem;
+	margin-top: 2rem;
+}
+
+.service-card,
+.service-item {
+	background: #fff;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	display: flex;
+	flex-direction: column;
+}
+
+.service-card:hover,
+.service-item:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.service-card h3,
+.service-item h3 {
+	font-size: 1.6rem;
+	margin-bottom: 1rem;
+	padding: 2rem 2rem 0;
+}
+
+.service-card p,
+.service-item p {
+	padding: 0 2rem;
+	margin-bottom: 1rem;
+}
+
+.service-card a,
+.service-item a {
+	display: inline-block;
+	margin: 0 2rem 2rem;
+	padding: 0.8rem 1.5rem;
+	background: #667eea;
+	color: #fff;
+	border-radius: 4px;
+	transition: background 0.3s ease;
+}
+
+.service-card a:hover,
+.service-item a:hover {
+	background: #764ba2;
+	text-decoration: none;
+}
+
+.service-image {
+	width: 100%;
+	height: 200px;
+	overflow: hidden;
+}
+
+.service-image img,
+.service-thumbnail {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* Team Grid */
+.team-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 2rem;
+	margin-top: 3rem;
+}
+
+.team-member {
+	text-align: center;
+	padding: 1.5rem;
+	background: #f9f9f9;
+	border-radius: 8px;
+	transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+	transform: translateY(-3px);
+}
+
+.team-photo {
+	width: 100%;
+	height: 250px;
+	object-fit: cover;
+	border-radius: 8px;
+	margin-bottom: 1rem;
+}
+
+.team-member h3 {
+	font-size: 1.4rem;
+	margin-bottom: 0.5rem;
+}
+
+.team-role {
+	color: #667eea;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Values Grid */
+.values-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 2rem;
+	margin-top: 2rem;
+}
+
+.value-card {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: #fff;
+	padding: 2rem;
+	border-radius: 8px;
+	text-align: center;
+	transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+	transform: scale(1.05);
+}
+
+.value-card h3 {
+	font-size: 1.4rem;
+	margin-bottom: 1rem;
+	color: #fff;
+}
+
+.value-card p {
+	margin: 0;
+	line-height: 1.6;
+}
+
+/* Portfolio Grid */
+.portfolio-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 2.5rem;
+	margin-top: 3rem;
+}
+
+.portfolio-item {
+	background: #fff;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	transition: box-shadow 0.3s ease;
+}
+
+.portfolio-item:hover {
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-image {
+	position: relative;
+	overflow: hidden;
+	height: 200px;
+}
+
+.portfolio-image img,
+.project-thumbnail {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.3s ease;
+}
+
+.portfolio-image:hover img {
+	transform: scale(1.05);
+}
+
+.portfolio-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.6);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	opacity: 0;
+	transition: opacity 0.3s ease;
+}
+
+.portfolio-image:hover .portfolio-overlay {
+	opacity: 1;
+}
+
+.portfolio-overlay h3 {
+	color: #fff;
+	text-align: center;
+}
+
+.portfolio-info {
+	padding: 1.5rem;
+}
+
+.portfolio-info h3 {
+	font-size: 1.4rem;
+	margin-bottom: 0.5rem;
+}
+
+.portfolio-info h3 a {
+	color: #333;
+}
+
+.project-category {
+	color: #667eea;
+	font-size: 0.9rem;
+	font-weight: 600;
+	margin-bottom: 1rem;
+}
+
+.project-excerpt {
+	color: #666;
+	margin-bottom: 1rem;
+	line-height: 1.6;
+}
+
+.read-more {
+	color: #667eea;
+	font-weight: 600;
+	transition: color 0.3s ease;
+}
+
+.read-more:hover {
+	color: #764ba2;
+}
+
+/* Statistics Grid */
+.stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 2rem;
+	margin-top: 2rem;
+}
+
+.stat-card {
+	background: #f5f5f5;
+	padding: 2rem;
+	border-radius: 8px;
+	text-align: center;
+	border-left: 4px solid #667eea;
+}
+
+.stat-number {
+	font-size: 3rem;
+	font-weight: 700;
+	color: #667eea;
+	margin-bottom: 0.5rem;
+}
+
+.stat-label {
+	color: #666;
+	font-size: 1rem;
+}
+
+/* Section Spacing */
+.services-preview,
+.team-section,
+.values-section,
+.portfolio-grid-section,
+.portfolio-stats,
+.cta-section {
+	padding: 4rem 0;
+}
+
+.services-preview,
+.team-section,
+.portfolio-stats {
+	background: #f9f9f9;
+}
+
+/* CTA Section */
+.cta-section {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: #fff;
+	text-align: center;
+	padding: 5rem 2rem;
+}
+
+.cta-section h2 {
+	font-size: 2.5rem;
+	margin-bottom: 1rem;
+	color: #fff;
+}
+
+.cta-section p {
+	font-size: 1.2rem;
+	margin-bottom: 2rem;
+}
+
+/* Button Styles */
+.btn {
+	display: inline-block;
+	padding: 0.8rem 1.5rem;
+	border-radius: 4px;
+	text-decoration: none;
+	transition: all 0.3s ease;
+	font-weight: 600;
+	cursor: pointer;
+	border: none;
+}
+
+.btn-primary {
+	background: #667eea;
+	color: #fff;
+}
+
+.btn-primary:hover {
+	background: #764ba2;
+}
+
+.btn-secondary {
+	background: #f5f5f5;
+	color: #333;
+}
+
+.btn-secondary:hover {
+	background: #e5e5e5;
+}
+
+.btn-large {
+	padding: 1rem 2rem;
+	font-size: 1.1rem;
+}
+
+/* Entry Content */
+.entry-content {
+	font-size: 1rem;
+	line-height: 1.8;
+	color: #333;
+}
+
+.entry-content h2 {
+	font-size: 2rem;
+	margin-top: 2rem;
+	margin-bottom: 1rem;
+}
+
+.entry-content h3 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+	margin-bottom: 0.8rem;
+}
+
+.entry-content img {
+	max-width: 100%;
+	height: auto;
+	margin: 1.5rem 0;
+	border-radius: 4px;
+}
+
+.entry-content ul,
+.entry-content ol {
+	margin-left: 1.5rem;
+	margin-bottom: 1rem;
+}
+
+.entry-content li {
+	margin-bottom: 0.5rem;
+}
+
+/* Page Header */
+.page-hero {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: #fff;
+	padding: 4rem 0;
+	text-align: center;
+	margin-bottom: 3rem;
+}
+
+.page-hero h1 {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-hero .subtitle {
+	font-size: 1.3rem;
+	opacity: 0.95;
+}
+
+/* Home Page Specific */
+.home-page .services-preview {
+	background: #fff;
+	border-top: 1px solid #e5e5e5;
+	border-bottom: 1px solid #e5e5e5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.hero-title {
+		font-size: 2.5rem;
+	}
+
+	.hero-subtitle {
+		font-size: 1.2rem;
+	}
+
+	.services-grid,
+	.team-grid,
+	.values-grid,
+	.portfolio-grid,
+	.stats-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.page-hero h1 {
+		font-size: 2rem;
+	}
+
+	.page-hero .subtitle {
+		font-size: 1rem;
+	}
+
+	.stat-number {
+		font-size: 2rem;
+	}
+
+	.cta-section h2 {
+		font-size: 1.8rem;
+	}
+
+	.services-preview,
+	.team-section,
+	.values-section,
+	.portfolio-grid-section,
+	.portfolio-stats,
+	.cta-section {
+		padding: 2rem 0;
+	}
+}
+
+@media (max-width: 480px) {
+	.container {
+		padding: 0 1rem;
+	}
+
+	.hero-title {
+		font-size: 1.8rem;
+	}
+
+	.service-card h3,
+	.service-item h3 {
+		font-size: 1.3rem;
+	}
+
+	.team-member {
+		padding: 1rem;
+	}
+
+	.btn-large {
+		display: block;
+		width: 100%;
+	}
+}

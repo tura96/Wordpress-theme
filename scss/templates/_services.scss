@@ -1,0 +1,248 @@
+/**
+ * Services Template Styles
+ */
+
+.services-page {
+	.page-hero {
+		position: relative;
+		padding: $spacing-3xl $spacing-lg;
+		// background: linear-gradient(135deg, $color-secondary 0%, $color-secondary-light 100%);
+		background: transparent;
+		background: $color-white;
+		color: $color-white;
+		overflow: hidden;
+		min-height: unset;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		max-width: 94%;
+		margin: auto;
+
+		.hero-overlay {
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background: $color-overlay-dark;
+			z-index: 1;
+		}
+
+		.container {
+			position: relative;
+			z-index: 2;
+			@include container;
+		}
+
+		.hero-content {
+			text-align: left;
+
+			    color: #333;
+				max-width: unset;
+		}
+
+		h1 {
+			font-size: $font-size-h1;
+			font-weight: $font-weight-bold;
+			margin: 0 0 $spacing-lg 0;
+			letter-spacing: $letter-spacing-wider;
+		}
+
+		.subtitle {
+			font-size: $font-size-small;
+			margin: 0;
+			opacity: 0.9;
+			font-weight: $font-weight-normal;
+			// max-width: 600px;
+			margin-left: auto;
+			margin-right: auto;
+		}
+	}
+
+	/* Intro Content */
+	.intro-content {
+		@include container;
+		padding: $padding-section-lg;
+		background: $color-white;
+		text-align: center;
+
+		p {
+			font-size: $font-size-base;
+			line-height: $line-height-relaxed;
+			color: $color-text-light;
+			margin-bottom: 1.25rem;
+		}
+
+		h2 {
+			font-size: 1.8rem;
+			font-weight: $font-weight-bold;
+			margin: $spacing-xl 0 1.25rem 0;
+			color: $color-text;
+		}
+	}
+
+	/* Services Grid */
+	.services-grid-section {
+		padding: $padding-section-lg;
+		background: $color-white;
+		background: transparent;
+		// border: 2px solid #f0f0f0;
+		background-color: rgba(255, 255, 255, 0.5);
+		max-width: 94%;
+		margin: auto;
+		margin-top: 30px;
+		margin-bottom: 30px;
+
+
+		.services-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+			gap: $spacing-2xl;
+			display: flex;
+			gap: 12px;
+		}
+
+		.service-item {
+			background: $color-white;
+			border-radius: $border-radius-md;
+			overflow: hidden;
+			box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+			transition: transform $transition-base, box-shadow $transition-base;
+			display: flex;
+			flex-direction: column;
+			flex: 24%;
+			@media (max-width: $breakpoint-lg) {
+				flex: 50%;
+			}
+
+			&:hover {
+				transform: translateY(-5px);
+				box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+			}
+		}
+
+		.service-image {
+			width: 100%;
+			height: 250px;
+			overflow: hidden;
+
+			.service-thumbnail {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				transition: transform $transition-base;
+			}
+
+			&:hover .service-thumbnail {
+				transform: scale(1.05);
+			}
+		}
+
+		.service-body {
+			padding: $spacing-lg;
+			flex-grow: 1;
+			display: flex;
+			flex-direction: column;
+
+			h3 {
+				// font-size: 1.3rem;
+				font-size: 20px;
+				font-weight: 600;
+				margin: 0 0 0.9375rem 0;
+				color: $color-text;
+			}
+
+			.service-excerpt {
+				// font-size: 0.95rem;
+				font-size: 18px;
+				line-height: 1.6;
+				color: #666;
+				margin: 0 0 1.25rem 0;
+				flex-grow: 1;
+
+				p {
+					margin: 0 0 0.9375rem 0;
+				}
+
+				p:last-child {
+					margin-bottom: 0;
+				}
+
+				ul,
+				ol {
+					margin: 0.9375rem 0;
+					padding-left: 1.25rem;
+					padding-left: 2.25rem;
+				}
+
+				ul li,
+				ol li {
+					margin: 0.5rem 0;
+					line-height: 1.6;
+					color: #666;
+				}
+			}
+
+			.btn {
+				// align-self: flex-start;
+				align-self: center;
+			}
+		}
+	}
+
+	/* CTA Section */
+	.cta-section {
+		padding: $padding-section-xl;
+		background: #ccc;
+		color: $color-white;
+		text-align: center;
+
+		.container {
+			@include container;
+		}
+
+		h2 {
+			font-size: 2.5rem;
+			font-weight: $font-weight-bold;
+			margin: 0 0 1.25rem 0;
+			letter-spacing: 1px;
+		}
+
+		p {
+			font-size: 1.6rem;
+			margin: 0 0 $spacing-xl 0;
+			opacity: 0.95;
+		}
+	}
+}
+
+/* Responsive */
+@media (max-width: $breakpoint-md) {
+	.services-page .page-hero {
+		padding: $spacing-2xl $spacing-md;
+
+		h1 {
+			font-size: $font-size-h2;
+		}
+
+		.subtitle {
+			font-size: $font-size-base;
+		}
+	}
+}
+
+@media (max-width: $breakpoint-xs) {
+	.services-page {
+		.intro-content {
+			padding: $spacing-lg;
+		}
+
+		.services-grid-section {
+			padding: $spacing-lg;
+		}
+
+		.cta-section {
+			padding: $spacing-2xl $spacing-lg;
+		}
+	}
+}

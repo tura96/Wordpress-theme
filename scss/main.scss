@@ -1,0 +1,29 @@
+/**
+ * TISCO Theme - Main SCSS File
+ * Imports all SCSS partials
+ */
+
+// Variables & Mixins
+@import 'variables';
+
+// Base Styles
+@import 'base/normalize';
+@import 'base/typography';
+@import 'base/links';
+
+// Layout & Components
+@import 'layout/header';
+@import 'layout/footer';
+@import 'layout/containers';
+
+// Page Templates
+@import 'templates/home';
+@import 'templates/services';
+@import 'templates/portfolio';
+@import 'templates/projects';
+@import 'templates/about';
+@import 'templates/single';
+
+// Utilities
+@import 'utilities/responsive';
+@import 'utilities/buttons';

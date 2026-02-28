@@ -1,0 +1,94 @@
+/**
+ * Container & Layout Utilities
+ */
+
+.container {
+	@include container;
+}
+
+.container-lg {
+	@include container-lg;
+}
+
+.entry {
+	margin-bottom: $spacing-2xl;
+}
+
+.entry-header {
+	margin-bottom: $spacing-lg;
+}
+
+.entry-title {
+	font-size: $font-size-h2;
+	margin-bottom: $spacing-md;
+}
+
+.entry-meta {
+	font-size: $font-size-small;
+	color: $color-text-light;
+}
+
+.entry-content {
+	font-size: $font-size-base;
+	line-height: $line-height-relaxed;
+
+	img {
+		max-width: 100%;
+		height: auto;
+		display: block;
+		margin: $spacing-lg 0;
+	}
+}
+
+.skip-link {
+	position: absolute;
+	top: -9999px;
+	left: -9999px;
+	z-index: -999;
+
+	&:focus {
+		top: 0;
+		left: 0;
+		z-index: $z-index-fixed;
+		padding: $spacing-md;
+		background: #000;
+		color: $color-white;
+		text-decoration: none;
+	}
+}
+
+.screen-reader-text {
+	clip: rect(1px, 1px, 1px, 1px);
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.section-title{
+	position: relative;
+	padding-bottom: 20px;
+	font-size: 5rem !important;
+    letter-spacing: 3px !important;
+	&::after{
+		content: '';
+		height: 10px;
+		width: 100px;
+		background-color: $color-primary;
+		display: block;
+		position: absolute;
+		left: 50%;
+		transform: translateX(-50%);
+		bottom: -10px;
+	}
+}
+
+.parallax {
+  /* Full height */
+  height: 100%;
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
